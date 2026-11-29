@@ -16,10 +16,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-02T07:08:10Z",
-            "open_issues": 470,
+            "open_issues": 477,
             "owner": "jqlang",
             "repo": "jq",
-            "stars": 36379,
+            "stars": 36484,
             "topics": [
               "jq"
             ]
@@ -38,8 +38,8 @@
             "id": 180954037,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:00:16Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-29T14:15:56Z",
+            "open_issues": 18,
             "owner": "itchyny",
             "repo": "gojq",
             "stars": 3822,
@@ -171,7 +171,7 @@
                 "open_issues": 341,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84539,
+                "stars": 84642,
                 "topics": [
                   "bash",
                   "cli",
@@ -199,11 +199,11 @@
                 "id": 336895436,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T16:07:11Z",
-                "open_issues": 61,
+                "last_commit": "2026-11-29T09:21:07Z",
+                "open_issues": 59,
                 "owner": "wader",
                 "repo": "fq",
-                "stars": 10642,
+                "stars": 10644,
                 "topics": [
                   "binary",
                   "cli",
@@ -682,7 +682,7 @@
                 "id": 492332301,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2023-07-19T23:02:43Z",
+                "last_commit": "2026-11-29T15:14:47Z",
                 "open_issues": 0,
                 "owner": "sighrobot",
                 "repo": "jqp",
@@ -830,10 +830,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 470,
+                "open_issues": 477,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36379,
+                "stars": 36484,
                 "topics": [
                   "jq"
                 ]
@@ -1122,10 +1122,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 470,
+                "open_issues": 477,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36379,
+                "stars": 36484,
                 "topics": [
                   "jq"
                 ]
@@ -1145,10 +1145,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 470,
+                "open_issues": 477,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36379,
+                "stars": 36484,
                 "topics": [
                   "jq"
                 ]
@@ -1168,10 +1168,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 470,
+                "open_issues": 477,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36379,
+                "stars": 36484,
                 "topics": [
                   "jq"
                 ]
@@ -1198,10 +1198,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 470,
+                "open_issues": 477,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36379,
+                "stars": 36484,
                 "topics": [
                   "jq"
                 ]
@@ -1263,11 +1263,11 @@
             "id": 215404927,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:21:47Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-29T01:44:33Z",
+            "open_issues": 20,
             "owner": "kellyjonbrazil",
             "repo": "jc",
-            "stars": 8711,
+            "stars": 8710,
             "topics": [
               "bash",
               "bash-scripting",
@@ -1529,7 +1529,7 @@
             "open_issues": 3,
             "owner": "fadado",
             "repo": "JBOL",
-            "stars": 81,
+            "stars": 82,
             "topics": [
               "jq",
               "json",
@@ -1700,8 +1700,8 @@
             "id": 180954037,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:00:16Z",
-            "open_issues": 16,
+            "last_commit": "2026-11-29T14:15:56Z",
+            "open_issues": 18,
             "owner": "itchyny",
             "repo": "gojq",
             "stars": 3822,
@@ -2005,7 +2005,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:48:21.071Z",
+    "last_updated": "2026-11-29T16:54:29.103Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome jq tools and resources.",
