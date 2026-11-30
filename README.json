@@ -16,10 +16,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-02T07:08:10Z",
-            "open_issues": 477,
+            "open_issues": 478,
             "owner": "jqlang",
             "repo": "jq",
-            "stars": 36484,
+            "stars": 36497,
             "topics": [
               "jq"
             ]
@@ -42,7 +42,7 @@
             "open_issues": 18,
             "owner": "itchyny",
             "repo": "gojq",
-            "stars": 3822,
+            "stars": 3823,
             "topics": [
               "cli-tool",
               "cli-utility",
@@ -69,7 +69,7 @@
             "open_issues": 6,
             "owner": "wader",
             "repo": "jqjq",
-            "stars": 774,
+            "stars": 775,
             "topics": [
               "jq"
             ]
@@ -167,11 +167,11 @@
                 "id": 13807606,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-24T12:49:22Z",
-                "open_issues": 341,
+                "last_commit": "2026-11-30T13:42:32Z",
+                "open_issues": 343,
                 "owner": "junegunn",
                 "repo": "fzf",
-                "stars": 84642,
+                "stars": 84681,
                 "topics": [
                   "bash",
                   "cli",
@@ -199,11 +199,11 @@
                 "id": 336895436,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T09:21:07Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-30T12:49:48Z",
+                "open_issues": 58,
                 "owner": "wader",
                 "repo": "fq",
-                "stars": 10644,
+                "stars": 10648,
                 "topics": [
                   "binary",
                   "cli",
@@ -238,7 +238,7 @@
                 "open_issues": 32,
                 "owner": "ynqa",
                 "repo": "jnv",
-                "stars": 6142,
+                "stars": 6141,
                 "topics": [
                   "autocomplete",
                   "cli",
@@ -269,7 +269,7 @@
                 "open_issues": 20,
                 "owner": "kislyuk",
                 "repo": "yq",
-                "stars": 3007,
+                "stars": 3009,
                 "topics": [
                   "cli",
                   "command-line",
@@ -298,7 +298,7 @@
                 "open_issues": 25,
                 "owner": "noahgorstein",
                 "repo": "jqp",
-                "stars": 2851,
+                "stars": 2852,
                 "topics": [
                   "go",
                   "jq",
@@ -349,7 +349,7 @@
                 "open_issues": 3,
                 "owner": "paololazzari",
                 "repo": "play",
-                "stars": 599,
+                "stars": 600,
                 "topics": [
                   "awk",
                   "cli",
@@ -830,10 +830,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "open_issues": 478,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36484,
+                "stars": 36497,
                 "topics": [
                   "jq"
                 ]
@@ -879,7 +879,7 @@
                 "language": "jq",
                 "license": "MIT",
                 "last_commit": "2026-10-04T08:05:48Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "wader",
                 "repo": "jq-lsp",
                 "stars": 135,
@@ -982,7 +982,7 @@
                 "id": 107561465,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:44:21Z",
+                "last_commit": "2026-11-30T03:10:47Z",
                 "open_issues": 7,
                 "owner": "davidnussio",
                 "repo": "vscode-jq-playground",
@@ -1122,10 +1122,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "open_issues": 478,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36484,
+                "stars": 36497,
                 "topics": [
                   "jq"
                 ]
@@ -1145,10 +1145,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "open_issues": 478,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36484,
+                "stars": 36497,
                 "topics": [
                   "jq"
                 ]
@@ -1168,10 +1168,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "open_issues": 478,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36484,
+                "stars": 36497,
                 "topics": [
                   "jq"
                 ]
@@ -1198,10 +1198,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-02T07:08:10Z",
-                "open_issues": 477,
+                "open_issues": 478,
                 "owner": "jqlang",
                 "repo": "jq",
-                "stars": 36484,
+                "stars": 36497,
                 "topics": [
                   "jq"
                 ]
@@ -1263,11 +1263,11 @@
             "id": 215404927,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:44:33Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-30T05:02:31Z",
+            "open_issues": 22,
             "owner": "kellyjonbrazil",
             "repo": "jc",
-            "stars": 8710,
+            "stars": 8709,
             "topics": [
               "bash",
               "bash-scripting",
@@ -1704,7 +1704,7 @@
             "open_issues": 18,
             "owner": "itchyny",
             "repo": "gojq",
-            "stars": 3822,
+            "stars": 3823,
             "topics": [
               "cli-tool",
               "cli-utility",
@@ -1752,7 +1752,7 @@
             "open_issues": 13,
             "owner": "fiatjaf",
             "repo": "jq-web",
-            "stars": 363,
+            "stars": 364,
             "topics": [
               "emscripten",
               "jq",
@@ -2005,7 +2005,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:29.103Z",
+    "last_updated": "2026-11-30T21:17:53.018Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome jq tools and resources.",
@@ -2017,7 +2017,7 @@
       "open_issues": 13,
       "owner": "jqlang",
       "repo": "awesome-jq",
-      "stars": 992,
+      "stars": 993,
       "topics": [
         "awesome",
         "jq"
